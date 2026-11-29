@@ -29,9 +29,9 @@ La lógica principal está hecha implementando nuestra propia **Lista Doblemente
 3. Dale en compilar y presiona `F5` para iniciar.
 
 ## Bitácora de avances
-Hecho **Día 1:** Creación de la solución, estructura de carpetas y configuración del repositorio.
-Hecho **Día 2:** Discusión del avance. Nodos y métodos básicos de la lista doble, modelos de turno y diseño inicial del Form.
-Pendiente **Día 3:** Inserciones intermedias, eliminación, adaptador de `LinkedList<T>` y vista del turno actual.
-Pendiente **Día 4:** Conexión con la interfaz, validaciones de campos (`ErrorProvider`) y pruebas de funcionamiento.
-Pendiente **Día 5:** Módulo de benchmark (comparativa de tiempos) y ventana de resultados.
+Hecho **Día 1:** Creación de la solución, estructura de carpetas y configuración del repositorio.<br>
+Hecho **Día 2:** Discusión del avance. Nodos y métodos básicos de la lista doble, modelos de turno y diseño inicial del Form.<br>
+Hecho **Día 3:** Inserciones intermedias, eliminación, adaptador de `LinkedList<T>` y vista del turno actual.<br>
+Pendiente **Día 4:** Conexión con la interfaz, validaciones de campos (`ErrorProvider`) y pruebas de funcionamiento.<br>
+Pendiente **Día 5:** Módulo de benchmark (comparativa de tiempos) y ventana de resultados.<br>
 Pendiente **Día 6:** Pruebas finales en modo Release, capturas de pantalla y documentación en `docs/`.
